@@ -1,4 +1,4 @@
-# AutomounterShell
+# AutomounterShell (amsh)
 - afișează prompt și execută comenzi externe,
 - implementează intern comanda cd cu comportament special:
     - verifică dacă calea traversează mountpoint-uri definite într-un fisier de configurare,
