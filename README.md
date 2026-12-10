@@ -16,3 +16,4 @@
 - `history.c`, `history.h` - history
 - `signals.c`, `signals.h` - signal handling
 - `proc.c`, `proc.h` - process handling
+- `error.c`, `error.h` - error handling for internal shell errors
